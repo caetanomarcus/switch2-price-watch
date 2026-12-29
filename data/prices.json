@@ -1532,6 +1532,12 @@
           "price": 379.78,
           "original_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 379.78,
+          "original_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price_ever": 379.78
@@ -1796,6 +1802,12 @@
         },
         {
           "date": "2026-12-17T17:27:46.945845+00:00",
+          "price": 185.07,
+          "original_price": 205.63,
+          "discount_pct": 10.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 185.07,
           "original_price": 205.63,
           "discount_pct": 10.0
@@ -2297,6 +2309,12 @@
           "price": 278.07,
           "original_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 278.07,
+          "original_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price_ever": 278.07
@@ -2729,6 +2747,12 @@
           "price": 449.1,
           "original_price": 499.0,
           "discount_pct": 10.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 449.1,
+          "original_price": 499.0,
+          "discount_pct": 10.0
         }
       ],
       "lowest_price_ever": 449.1
@@ -3059,6 +3083,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 288.21,
+          "original_price": 320.23,
+          "discount_pct": 10.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 288.21,
           "original_price": 320.23,
           "discount_pct": 10.0
@@ -3767,6 +3797,12 @@
           "price": 332.1,
           "original_price": 369.0,
           "discount_pct": 10.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 332.1,
+          "original_price": 369.0,
+          "discount_pct": 10.0
         }
       ],
       "lowest_price_ever": 332.1
@@ -4100,6 +4136,12 @@
           "price": 782.09,
           "original_price": 789.99,
           "discount_pct": 1.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 782.09,
+          "original_price": 789.99,
+          "discount_pct": 1.0
         }
       ],
       "lowest_price_ever": 782.09
@@ -4430,6 +4472,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 449.0,
+          "original_price": 498.89,
+          "discount_pct": 10.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 449.0,
           "original_price": 498.89,
           "discount_pct": 10.0
@@ -4919,6 +4967,12 @@
           "price": 395.1,
           "original_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 395.1,
+          "original_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price_ever": 395.1
@@ -5249,6 +5303,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 1781.99,
+          "original_price": 1799.99,
+          "discount_pct": 1.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 1781.99,
           "original_price": 1799.99,
           "discount_pct": 1.0
@@ -5585,6 +5645,12 @@
           "price": 1217.69,
           "original_price": 1229.99,
           "discount_pct": 1.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 1217.69,
+          "original_price": 1229.99,
+          "discount_pct": 1.0
         }
       ],
       "lowest_price_ever": 1217.69
@@ -5915,6 +5981,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 968.19,
+          "original_price": 1029.99,
+          "discount_pct": 6.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 968.19,
           "original_price": 1029.99,
           "discount_pct": 6.0
@@ -6434,6 +6506,12 @@
           "price": 1352.88,
           "original_price": 1380.49,
           "discount_pct": 2.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 1352.88,
+          "original_price": 1380.49,
+          "discount_pct": 2.0
         }
       ],
       "lowest_price_ever": 1352.88
@@ -6764,6 +6842,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 1107.39,
+          "original_price": 1129.99,
+          "discount_pct": 2.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 1107.39,
           "original_price": 1129.99,
           "discount_pct": 2.0
@@ -7325,6 +7409,12 @@
           "price": 999.99,
           "original_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 999.99,
+          "original_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price_ever": 999.99
@@ -7655,6 +7745,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 1163.99,
+          "original_price": 1199.99,
+          "discount_pct": 3.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 1163.99,
           "original_price": 1199.99,
           "discount_pct": 3.0
@@ -8081,6 +8177,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 299.0,
+          "original_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 299.0,
           "original_price": null,
           "discount_pct": null
@@ -8903,6 +9005,12 @@
           "price": 607.99,
           "original_price": 639.99,
           "discount_pct": 5.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 607.99,
+          "original_price": 639.99,
+          "discount_pct": 5.0
         }
       ],
       "lowest_price_ever": 607.99
@@ -9224,6 +9332,12 @@
           "price": 614.39,
           "original_price": 639.99,
           "discount_pct": 4.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 614.39,
+          "original_price": 639.99,
+          "discount_pct": 4.0
         }
       ],
       "lowest_price_ever": 614.39
@@ -9524,6 +9638,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 507.59,
+          "original_price": 539.99,
+          "discount_pct": 6.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 507.59,
           "original_price": 539.99,
           "discount_pct": 6.0
@@ -9860,6 +9980,12 @@
           "price": 507.59,
           "original_price": 539.99,
           "discount_pct": 6.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 507.59,
+          "original_price": 539.99,
+          "discount_pct": 6.0
         }
       ],
       "lowest_price_ever": 507.59
@@ -10154,6 +10280,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 507.59,
+          "original_price": 539.99,
+          "discount_pct": 6.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 507.59,
           "original_price": 539.99,
           "discount_pct": 6.0
@@ -10490,6 +10622,12 @@
           "price": 601.59,
           "original_price": 639.99,
           "discount_pct": 6.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 601.59,
+          "original_price": 639.99,
+          "discount_pct": 6.0
         }
       ],
       "lowest_price_ever": 601.59
@@ -10817,6 +10955,12 @@
           "price": 512.99,
           "original_price": 539.99,
           "discount_pct": 5.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 512.99,
+          "original_price": 539.99,
+          "discount_pct": 5.0
         }
       ],
       "lowest_price_ever": 512.99
@@ -11129,6 +11273,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 695.59,
+          "original_price": 739.99,
+          "discount_pct": 6.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 695.59,
           "original_price": 739.99,
           "discount_pct": 6.0
@@ -11456,6 +11606,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 686.19,
+          "original_price": 729.99,
+          "discount_pct": 6.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 686.19,
           "original_price": 729.99,
           "discount_pct": 6.0
@@ -11792,6 +11948,12 @@
           "price": 797.99,
           "original_price": 839.99,
           "discount_pct": 5.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 797.99,
+          "original_price": 839.99,
+          "discount_pct": 5.0
         }
       ],
       "lowest_price_ever": 797.99
@@ -12110,6 +12272,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 601.59,
+          "original_price": 639.99,
+          "discount_pct": 6.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 601.59,
           "original_price": 639.99,
           "discount_pct": 6.0
@@ -12740,6 +12908,18 @@
           "price": 671.04,
           "original_price": 699.0,
           "discount_pct": 4.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 700.79,
+          "original_price": 729.99,
+          "discount_pct": 4.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 671.04,
+          "original_price": 699.0,
+          "discount_pct": 4.0
         }
       ],
       "lowest_price_ever": 671.04
@@ -13025,6 +13205,12 @@
           "price": 846.71,
           "original_price": 881.99,
           "discount_pct": 4.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 846.71,
+          "original_price": 881.99,
+          "discount_pct": 4.0
         }
       ],
       "lowest_price_ever": 846.71
@@ -13295,6 +13481,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 796.79,
+          "original_price": 829.99,
+          "discount_pct": 4.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 796.79,
           "original_price": 829.99,
           "discount_pct": 4.0
@@ -13619,6 +13811,12 @@
           "price": 601.59,
           "original_price": 639.99,
           "discount_pct": 6.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 601.59,
+          "original_price": 639.99,
+          "discount_pct": 6.0
         }
       ],
       "lowest_price_ever": 601.59
@@ -13928,6 +14126,12 @@
           "price": 814.79,
           "original_price": 839.99,
           "discount_pct": 3.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 814.79,
+          "original_price": 839.99,
+          "discount_pct": 3.0
         }
       ],
       "lowest_price_ever": 814.79
@@ -14192,6 +14396,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 521.85,
+          "original_price": 537.99,
+          "discount_pct": 3.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 521.85,
           "original_price": 537.99,
           "discount_pct": 3.0
@@ -15263,6 +15473,12 @@
           "price": 775.99,
           "original_price": 799.99,
           "discount_pct": 3.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 775.99,
+          "original_price": 799.99,
+          "discount_pct": 3.0
         }
       ],
       "lowest_price_ever": 775.99
@@ -15482,6 +15698,12 @@
           "price": 805.09,
           "original_price": 829.99,
           "discount_pct": 3.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 805.09,
+          "original_price": 829.99,
+          "discount_pct": 3.0
         }
       ],
       "lowest_price_ever": 805.09
@@ -15686,6 +15908,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 740.49,
+          "original_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 740.49,
           "original_price": null,
           "discount_pct": null
@@ -15941,6 +16169,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 464.07,
+          "original_price": 499.0,
+          "discount_pct": 7.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 464.07,
           "original_price": 499.0,
           "discount_pct": 7.0
@@ -16343,6 +16577,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 1084.79,
+          "original_price": 1129.99,
+          "discount_pct": 4.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 1084.79,
           "original_price": 1129.99,
           "discount_pct": 4.0
@@ -19109,6 +19349,12 @@
           "price": 979.99,
           "original_price": 999.99,
           "discount_pct": 2.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 979.99,
+          "original_price": 999.99,
+          "discount_pct": 2.0
         }
       ],
       "lowest_price_ever": 979.99
@@ -19670,6 +19916,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 435.9,
+          "original_price": 468.71,
+          "discount_pct": 7.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 435.9,
           "original_price": 468.71,
           "discount_pct": 7.0
@@ -21524,6 +21776,12 @@
           "price": 404.1,
           "original_price": 449.0,
           "discount_pct": 10.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 404.1,
+          "original_price": 449.0,
+          "discount_pct": 10.0
         }
       ],
       "lowest_price_ever": 399.0
@@ -21974,6 +22232,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 309.9,
+          "original_price": 326.21,
+          "discount_pct": 5.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 309.9,
           "original_price": 326.21,
           "discount_pct": 5.0
@@ -22583,6 +22847,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 438.08,
+          "original_price": 471.05,
+          "discount_pct": 7.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 438.08,
           "original_price": 471.05,
           "discount_pct": 7.0
@@ -23543,6 +23813,12 @@
           "price": 939.99,
           "original_price": 999.99,
           "discount_pct": 6.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 939.99,
+          "original_price": 999.99,
+          "discount_pct": 6.0
         }
       ],
       "lowest_price_ever": 686.19
@@ -23999,6 +24275,12 @@
           "price": 359.1,
           "original_price": 399.0,
           "discount_pct": 10.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 359.1,
+          "original_price": 399.0,
+          "discount_pct": 10.0
         }
       ],
       "lowest_price_ever": 359.1
@@ -24305,6 +24587,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 764.88,
+          "original_price": 780.49,
+          "discount_pct": 2.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 764.88,
           "original_price": 780.49,
           "discount_pct": 2.0
@@ -25214,6 +25502,12 @@
           "price": 369.9,
           "original_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 369.9,
+          "original_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price_ever": 369.9
@@ -25400,6 +25694,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 297.52,
+          "original_price": 319.91,
+          "discount_pct": 7.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 297.52,
           "original_price": 319.91,
           "discount_pct": 7.0
@@ -25592,6 +25892,12 @@
           "price": 349.0,
           "original_price": 387.78,
           "discount_pct": 10.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 349.0,
+          "original_price": 387.78,
+          "discount_pct": 10.0
         }
       ],
       "lowest_price_ever": 349.0
@@ -25682,6 +25988,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 511.0,
+          "original_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 511.0,
           "original_price": null,
           "discount_pct": null
@@ -25799,6 +26111,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 739.9,
+          "original_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 739.9,
           "original_price": null,
           "discount_pct": null
@@ -26210,6 +26528,12 @@
           "price": 426.2,
           "original_price": 458.28,
           "discount_pct": 7.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 426.2,
+          "original_price": 458.28,
+          "discount_pct": 7.0
         }
       ],
       "lowest_price_ever": 426.2
@@ -26354,6 +26678,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 415.9,
+          "original_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 415.9,
           "original_price": null,
           "discount_pct": null
@@ -26531,6 +26861,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 439.0,
+          "original_price": null,
+          "discount_pct": null
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 439.0,
           "original_price": null,
           "discount_pct": null
@@ -27950,6 +28286,12 @@
           "price": 4599.0,
           "original_price": 5110.0,
           "discount_pct": 10.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 4599.0,
+          "original_price": 5110.0,
+          "discount_pct": 10.0
         }
       ],
       "lowest_price_ever": 4599.0
@@ -28346,6 +28688,12 @@
           "price": 299.0,
           "original_price": 332.22,
           "discount_pct": 10.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 299.0,
+          "original_price": 332.22,
+          "discount_pct": 10.0
         }
       ],
       "lowest_price_ever": 299.0
@@ -28559,6 +28907,12 @@
           "price": 368.56,
           "original_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 368.56,
+          "original_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price_ever": 368.56
@@ -28625,6 +28979,12 @@
         },
         {
           "date": "2026-12-28T21:49:45.511305+00:00",
+          "price": 373.91,
+          "original_price": 439.89,
+          "discount_pct": 15.0
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
           "price": 373.91,
           "original_price": 439.89,
           "discount_pct": 15.0
@@ -28756,9 +29116,9 @@
       "lowest_price_ever": 299.0
     },
     "Promobit (Shopee)::the-legend-of-zelda-ocarina-of-time-nintendo-switch-2-capa-normal": {
-      "title": "The Legend of Zelda: Ocarina of Time - Nintendo Switch 2 Capa Normal",
+      "title": "The Legend of Zelda: Ocarina of Time Nintendo Switch 2 Capa Normal",
       "store": "Promobit (Shopee)",
-      "url": "https://www.promobit.com.br/oferta/the-legend-of-zelda-ocarina-of-time-nintendo-switch-2-capa-normal-3354587-3354587/",
+      "url": "https://www.promobit.com.br/oferta/the-legend-of-zelda-ocarina-of-time-nintendo-switch-2-capa-normal-3363199-3363199/",
       "currency": "BRL",
       "history": [
         {
@@ -28766,9 +29126,15 @@
           "price": 330.6,
           "original_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 295.33,
+          "original_price": null,
+          "discount_pct": null
         }
       ],
-      "lowest_price_ever": 330.6
+      "lowest_price_ever": 295.33
     },
     "Promobit (Mercado Livre)::goodnight-universe-nintendo-switch-2": {
       "title": "Goodnight Universe - Nintendo Switch 2",
@@ -28799,7 +29165,67 @@
         }
       ],
       "lowest_price_ever": 236.55
+    },
+    "Promobit (Mercado Livre)::suporte-controle-joy-con-nintendo-switch-2-preto": {
+      "title": "Suporte controle Joy Con Nintendo Switch 2 Preto",
+      "store": "Promobit (Mercado Livre)",
+      "url": "https://www.promobit.com.br/oferta/suporte-controle-joy-con-nintendo-switch-2-preto-3363507-3363507/",
+      "currency": "BRL",
+      "history": [
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 44.0,
+          "original_price": 69.0,
+          "discount_pct": 36.2
+        }
+      ],
+      "lowest_price_ever": 44.0
+    },
+    "Promobit (Amazon)::jogo-it-takes-two-nintendo-switch-2-ingl-s": {
+      "title": "Jogo It Takes Two Nintendo Switch 2 Inglês",
+      "store": "Promobit (Amazon)",
+      "url": "https://www.promobit.com.br/oferta/jogo-it-takes-two-nintendo-switch-2-ingles-3362649-3362649/",
+      "currency": "BRL",
+      "history": [
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 249.19,
+          "original_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price_ever": 249.19
+    },
+    "Promobit (Amazon)::monster-hunter-wilds-deluxe-edition-nintendo-switch-2": {
+      "title": "Monster Hunter Wilds: Deluxe Edition - Nintendo Switch 2",
+      "store": "Promobit (Amazon)",
+      "url": "https://www.promobit.com.br/oferta/monster-hunter-wilds-deluxe-edition-nintendo-switch-2-3362546-3362546/",
+      "currency": "BRL",
+      "history": [
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 219.91,
+          "original_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price_ever": 219.91
+    },
+    "Promobit (Amazon)::dragon-quest-monster-the-withered-world-nintendo-switch-2-exclusivo-amazon": {
+      "title": "Dragon Quest Monster: The Withered World - Nintendo Switch 2 (Exclusivo Amazon)",
+      "store": "Promobit (Amazon)",
+      "url": "https://www.promobit.com.br/oferta/dragon-quest-monster-the-withered-world-nintendo-switch-2-exclusivo-amazon-3362540-3362540/",
+      "currency": "BRL",
+      "history": [
+        {
+          "date": "2026-12-29T19:24:58.263630+00:00",
+          "price": 307.91,
+          "original_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price_ever": 307.91
     }
   },
-  "last_updated": "2026-12-28T21:49:45.511305+00:00"
+  "last_updated": "2026-12-29T19:24:58.263630+00:00"
 }
